@@ -1,6 +1,6 @@
 <p><img src="assets/night-sky.svg" width="100%" alt="Hi, I'm Oumayma. Data scientist in banking, retail and AI. I make numbers talk, I clean data until it shines, and I answer business questions with data."></p>
 
-<p><img src="assets/model-map.svg" width="100%" alt=+MODELS_ALT+></p>
+<p><img src="assets/model-map.svg" width="100%" alt="Models from statistics at INSEA, from work, and from the MSc in AI: decision trees, random forests, SVM, KNN, bagging, boosting, k-means, DBSCAN, hierarchical clustering, Q-learning, SARSA, perceptron, MLP, deep learning, transfer learning, attention, BERT, YOLO, genetic algorithms, A*, hill climbing, tabu search, simulated annealing, Bayesian models, fuzzy logic, knowledge graphs, ontologies, neurosymbolic AI, neuro-fuzzy, multi-agent systems"></p>
 
 <p align="center">
 <a href="https://github.com/O-umayma/ascii-paintings"><img src="assets/painting.webp" width="49%" alt="The Starry Night painted with moving text characters in Python"></a>
